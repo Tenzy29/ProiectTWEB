@@ -20,4 +20,12 @@ app.get("/api/info", (req, res) => {
   });
 });
 
+app.get("/api/imports/:id",(req,res)=>{
+    res.json({
+    "id": req.params.id,
+    "status": "PROCESSING",
+    "progress": 45
+    });
+});
+
 export default app;
