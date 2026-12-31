@@ -14,6 +14,7 @@ a integritatii datelor si a comportamentului in situatii de eroare.
 | Vitest Coverage V8 | Masurarea acoperirii codului |
 | Playwright | Testare end-to-end |
 | k6 | Testare de performanta |
+| Node.js Test Runner | Test automat initial pentru scheletul M1 |
 
 ## 3. Teste unitare
 
@@ -55,7 +56,7 @@ a integritatii datelor si a comportamentului in situatii de eroare.
 | NT-01 | Parola incorecta | HTTP 401 |
 | NT-02 | Cerere neautentificata | HTTP 401 |
 | NT-03 | USER acceseaza o ruta ADMIN | HTTP 403 |
-| NT-04 | Acces la importul altui utilizator | HTTP 403 sau 404 conform politicii |
+| NT-04 | Acces la importul altui utilizator | HTTP 404 |
 | NT-05 | Fisier cu structura invalida | HTTP 400 |
 | NT-06 | Import inexistent | HTTP 404 |
 | NT-07 | Cont dezactivat | Acces refuzat |

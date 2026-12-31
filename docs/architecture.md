@@ -286,3 +286,67 @@ flowchart TD
 8. Datele valide, erorile si progresul sunt salvate tranzactional.
 9. Workerul actualizeaza starea finala a importului.
 10. Utilizatorul poate consulta rezultatele procesarii.
+
+## 5. Securitate si configurare
+
+### 5.1. Autentificare
+
+Se propune utilizarea sesiunilor administrate pe server,
+cu un identificator de sesiune transmis prin cookie.
+
+Cookie-ul va utiliza optiunile HttpOnly si SameSite,
+iar in productie va utiliza Secure impreuna cu HTTPS.
+
+Operatiile care modifica date vor beneficia de protectie CSRF.
+
+Parolele vor fi stocate exclusiv sub forma de hash,
+utilizand o biblioteca dedicata.
+
+### 5.2. Autorizare
+
+Permisiunile vor fi verificate pe server pentru fiecare
+operatie protejata.
+
+Accesul la datele comerciale va fi limitat la
+proprietarul acestora.
+
+Incercarea de accesare a unei resurse private apartinand
+altui utilizator va returna HTTP 404.
+
+Accesarea unei functionalitati administrative de catre
+un utilizator obisnuit va returna HTTP 403.
+
+### 5.3. CORS
+
+In mediul de dezvoltare, accesul frontendului va fi permis
+doar pentru originile configurate explicit.
+
+Originea propusa pentru dezvoltare este:
+
+http://localhost:5173
+
+CORS nu va inlocui verificarile de autentificare si autorizare.
+
+### 5.4. Variabile de mediu
+
+Configuratia aplicatiei va fi gestionata prin variabile
+de mediu.
+
+Fisierul .env nu va fi inclus in repository.
+Fisierul .env.example va contine doar valori demonstrative.
+
+### 5.5. Tratarea erorilor
+
+Aplicatia va utiliza raspunsuri de eroare JSON standardizate.
+
+Raspunsurile si jurnalele nu vor contine parole, secrete,
+identificatori de sesiune sau alte informatii sensibile.
+
+### 5.6. Securitatea importurilor
+
+- Verificarea structurii fisierelor CSV.
+- Limitarea dimensiunii fisierelor incarcate.
+- Generarea unor nume interne unice pentru fisiere.
+- Stocarea fisierelor in afara directoarelor publice.
+- Verificarea proprietarului importului.
+- Tratarea valorilor periculoase la exportul CSV.

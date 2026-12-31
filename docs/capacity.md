@@ -48,7 +48,7 @@ si va fi repetat de cel putin 3 ori in conditii comparabile.
 
 ## 5. Obiective de performanta propuse
 
-- Latența p95 pentru consultarile standard sub 500 ms.
+- Latenta p95 pentru consultarile standard sub 500 ms.
 - Latenta p95 pentru rapoartele agregate sub 1.500 ms.
 - Rata erorilor neasteptate sub 1%.
 - Minimum 5 joburi de import concurente.

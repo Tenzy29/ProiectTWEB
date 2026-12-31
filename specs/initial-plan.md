@@ -197,15 +197,15 @@ Verificari planificate:
 - [x] Identificarea actorilor si responsabilitatilor acestora.
 - [x] Stabilirea functionalitatilor principale.
 - [x] Identificarea regulilor de business.
-- [ ] Definirea cazurilor de utilizare si criteriilor de acceptare.
-- [ ] Proiectarea bazei de date.
-- [ ] Proiectarea API-ului REST.
-- [ ] Definirea arhitecturii aplicatiei.
-- [ ] Documentarea alternativelor ASY si DBP.
-- [ ] Definirea profilului de sarcina.
-- [ ] Elaborarea planului de testare.
-- [ ] Realizarea scheletului executabil.
-- [ ] Finalizarea documentatiei M1.
+- [x] Definirea cazurilor de utilizare si criteriilor de acceptare.
+- [x] Proiectarea bazei de date.
+- [x] Proiectarea API-ului REST.
+- [x] Definirea arhitecturii aplicatiei.
+- [x] Documentarea alternativelor ASY si DBP.
+- [x] Definirea profilului de sarcina.
+- [x] Elaborarea planului de testare.
+- [x] Realizarea scheletului executabil.
+- [x] Finalizarea documentatiei M1.
 
 ### M2 - Backend si testare
 
@@ -235,5 +235,5 @@ Verificari planificate:
 | Membru | Responsabilitati |
 |--------|------------------|
 | Ionita Alexandru | Backend, baza de date, API REST, documentatie initiala |
-| Nume coleg | De stabilit |
-| Nume coleg | De stabilit |
+| Iustin Filip Alexandru | De stabilit |
+| Luca Gheorghe | De stabilit |
