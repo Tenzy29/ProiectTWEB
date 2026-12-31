@@ -20,6 +20,8 @@ Pachetele arhitecturale obligatorii sunt:
 | Membru | Responsabilitati |
 |--------|------------------|
 | Ionita Alexandru | Backend, baza de date, API REST si documentatie initiala |
+| Iustin Filip Alexandru | ... |
+| Luca Gheorghe | ... |
 
 ## 3. Tehnologii
 
